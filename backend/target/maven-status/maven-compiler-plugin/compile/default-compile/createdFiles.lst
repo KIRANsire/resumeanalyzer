@@ -1,0 +1,9 @@
+com\citybeacon\model\Issue.class
+com\citybeacon\config\DataInitializer.class
+com\citybeacon\controller\AdminController.class
+com\citybeacon\repository\IssueRepository.class
+com\citybeacon\CityBeaconApplication.class
+com\citybeacon\controller\IssueController.class
+com\citybeacon\model\User.class
+com\citybeacon\repository\UserRepository.class
+com\citybeacon\controller\AuthController.class
